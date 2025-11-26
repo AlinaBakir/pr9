@@ -67,7 +67,7 @@ class GitAutomation:
             errors="replace"
         )
 
-        desired = "https://github.com/AlinaBakir/9"
+        desired = "https://github.com/AlinaBakir/pr9"
 
         if result.returncode != 0:
             self.run_command(f"git remote add origin {desired}")
